@@ -1,0 +1,68 @@
+h3 {
+    color: blue;
+}
+
+h2.skills {
+    font-size: 3rem;
+}
+
+p.skills {
+    color: red;
+}
+
+.skills {
+    font-style: italic;
+}
+
+.skills {
+    font-size: 1rem;
+}
+
+#tecnologias {
+    color: yellow;
+}
+
+h1, h2, h3 {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+* {
+
+}
+
+body > a {
+    font-style: italic;
+}
+
+a:hover {
+    font-size: 4rem;
+}
+
+* {
+    /* background-color: rgba(255, 0, 255, 0.1); */
+}
+
+body {
+    text-align: center;
+    font-family: "Playwrite AU SA Guides", cursive;
+}
+
+body {
+    font-family: "Inter", Arial, sans-serif;
+    line-height: 1.5;
+    color: #222;
+    background-color: #c9c9c9;
+    max-width: 50vw;
+    margin: 0 auto;
+}
+h1, h2 {
+    color: hsl(3 80% 40%);
+}
+h1 {
+    font-size: 2.5rem;
+}
+a { color: hsl(3 80% 40%); }
+th { text-align: left; }
+input, button, textarea, select {
+    font-family: inherit;
+}
